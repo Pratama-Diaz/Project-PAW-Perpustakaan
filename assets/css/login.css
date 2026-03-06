@@ -1,0 +1,71 @@
+/* Css untuk halaman login */
+.login-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eaf4ff;
+}
+
+.form-container {
+  width: 330px;
+  padding: 25px;
+  text-align: center;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #d0d7e3;
+}
+
+.form-container h2 {
+  font-size: 1.5em;
+  margin-bottom: 18px;
+  color: #3a5f8a;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #8fb3d9;
+  background: #f8fbff;
+  font-size: 1em;
+}
+
+.login-form input:focus {
+  border-color: #5b9bd5;
+  outline: none;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #5b9bd5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #4a8ac7;
+}
+
+.login-form .link {
+  margin-top: 12px;
+  font-size: 0.9em;
+}
+
+.login-form .link a {
+  color: #3b79c9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-form .link a:hover {
+  text-decoration: underline;
+}
+.error {
+  color: red;
+}

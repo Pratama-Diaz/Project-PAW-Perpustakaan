@@ -1,0 +1,95 @@
+/* Css untuk footer 2 dimaksudkan pada footer yang dimiliki admin akan menggunakan css ini */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.content {
+    flex: 1;
+}
+
+.footer-main {
+  background: #222;
+  color: #ccc;
+  padding: 10px 30px;
+  margin-top: 20px;
+  width: 1360px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-left: 360px;
+  margin-right: 150px;
+}
+
+.footer-left,
+.footer-mid,
+.footer-left {
+  flex: 1;
+}
+
+.footer-left h2 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.footer-left p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.footer-mid h3,
+.footer-left h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-mid ul,
+.footer-left ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-mid li,
+.footer-left li {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.footer-mid a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-mid a:hover {
+  color: #fff;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+  margin-top: 10px;
+  border-top: 1px solid #444;
+  font-size: 0.9em;
+}
+
+.footer-logo {
+  margin-top: 15px;
+  max-width: 120px;
+  height: auto;
+}

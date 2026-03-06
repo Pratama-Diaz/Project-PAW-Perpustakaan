@@ -1,0 +1,84 @@
+/* Pada bagian admin ada tabel yang digunakan seperti daftar pemustaka, status pemeinjaman, data pengembalian, tabel di dalamnya pakai css ini */
+.content {
+    width: 1100px;
+    margin-left: 260px;
+    padding: 30px;
+    background: #f5f7fa;
+}
+
+/* bagian pembungkus tabel */
+.container-table {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    animation: fadeIn 0.4s ease;
+}
+
+/* bagian tabel */
+.draft-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+    font-size: 16px;
+    background: white;
+}
+
+/* bagian judul tabel */
+.draft-table caption {
+    caption-side: top;
+    padding: 12px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* bagian header kolom */
+.draft-table th {
+    background: #3a6073;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+/* bagian isi tabel */
+.draft-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e0e6ed;
+    background: #fafbfd;
+}
+
+
+/* bagian warna saat baris dihover */
+.draft-table tr:hover td {
+    background: #d1ecf1;
+    cursor: pointer;
+}
+
+.btn-edit {
+    padding: 6px 14px;
+    background-color: green; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    box-shadow: 0 8px 16px black;
+}
+.returned {
+    color: red;
+}
+.borrow {
+    color: green;
+}
+.process {
+    color: #fca503;
+}

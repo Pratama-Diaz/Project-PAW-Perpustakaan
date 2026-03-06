@@ -1,0 +1,84 @@
+/* Css untuk footer pada folder components */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.site-main {
+    flex: 1;
+}
+.footer-main {
+  background: #222;
+  color: #ccc;
+  padding: 10px 30px;
+  margin-top: 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0px;
+}
+
+.footer-left,
+.footer-mid,
+.footer-left {
+  flex: 1;
+}
+
+.footer-left h2 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.footer-left p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.footer-mid h3,
+.footer-left h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-mid ul,
+.footer-left ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-mid li,
+.footer-left li {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.footer-mid a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-mid a:hover {
+  color: #fff;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+  margin-top: 10px;
+  border-top: 1px solid #444;
+  font-size: 0.9em;
+}

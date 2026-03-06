@@ -1,0 +1,42 @@
+/* Css untuk halaman stok habis, ketika menampilkan bahwa stok habis */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px 60px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #d9534f; /* Warna merah untuk status "Habis" */
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #d9534f;
+    padding-bottom: 10px;
+}
+.back-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #ffffff;
+    background-color: #5cb85c; /* Warna hijau untuk tombol kembali */
+    border: none;
+    border-radius: 5px;
+    text-decoration: none; /* Menghilangkan garis bawah pada link */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.back-button:hover {
+    background-color: #4cae4c;
+}

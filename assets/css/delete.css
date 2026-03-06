@@ -1,0 +1,65 @@
+/* Css untuk halaman delete buku tepatnya konfirmasi delete di folder admin */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #e8f2ff, #bcdcff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.card {
+    background: #fff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    text-align: center;
+    animation: fadeIn 0.3s ease;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* button style */
+.btn-pinjam {
+    padding: 6px 14px;
+    background-color: #1e90ff; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-pinjam:hover {
+    background-color: #1c86ee;
+}
+
+/*VERSI MERAH UNTUK TOMBOL YES*/
+.btn-delete {
+    background-color: #ff4d4d;
+}
+
+.btn-delete:hover {
+    background-color: #d93636;
+}

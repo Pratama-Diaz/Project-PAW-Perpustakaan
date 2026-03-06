@@ -1,0 +1,74 @@
+/* Css untuk homepage atau index*/
+.hero {
+  width: 100%;
+  padding: 120px 20px;
+  background: #67B2D8;
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box; 
+
+}
+
+.hero h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* CTA BUTTON */
+.cta-button {
+  padding: 14px 30px;
+  background: white;
+  color: #0056d6;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cta-button:hover {
+  background: #eaf1ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255,255,255,0.3);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 60px 50px;
+  gap: 30px;
+  text-align: center;
+}
+.feature-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.feature-box h3 {
+  color: #005bb5;
+  margin-bottom: 10px;
+}
+.footer {
+  background: #003366;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  margin-top: 40px;
+}
+.feature-box:hover {
+  box-shadow: 0 8px 16px black;
+}
